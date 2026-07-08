@@ -13,3 +13,5 @@ When the name tags are on the side of the player, it splits the frame into two s
 In the newer version, where the name tags are directly in front of the camera, it reads all words and compares them against the name list to find the most accurate match.
 
 <img width="3840" height="486" alt="IMG_0973_ocr" src="https://github.com/user-attachments/assets/640052d7-7d91-4818-97df-78985b77e81d" />
+
+UPDATE: Reversal tool has been created to undo renaming of videos for easier retests.
