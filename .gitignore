@@ -216,3 +216,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# BXS ignore
+logs/*
+names_list/*
+output/*
+reversal/*
+
+!logs/.gitkeep
+!names_list/.gitkeep
+!output/.gitkeep
+!reversal/.gitkeep
