@@ -228,3 +228,5 @@ reversal/*
 !names_list/.gitkeep
 !output/.gitkeep
 !reversal/.gitkeep
+
+.history/*
