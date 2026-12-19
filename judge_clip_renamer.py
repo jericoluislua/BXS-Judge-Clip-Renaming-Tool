@@ -1,7 +1,6 @@
 from paddleocr import PaddleOCR
 import os
 from thefuzz import fuzz, process
-from matplotlib import pyplot as plt
 import logging
 
 # gpu_available  = paddle.device.is_compiled_with_cuda()
@@ -32,7 +31,6 @@ if choice == 'c' or choice == 'q':  # '\x1b' is the Escape key
     exit()
 
 choice = int(choice)
-selected_names_list_file = os.path.join(f'{os.path.dirname(__file__)}/names_list', names_list_files[choice - 1])
 
 selected_names_list_file = os.path.join(f'{os.path.dirname(__file__)}/names_list', names_list_files[choice - 1])
 print(f"Selected: {selected_names_list_file}")
